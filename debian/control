@@ -1,0 +1,12 @@
+Source: ros-rolling-mcp-cpp-sdk
+Section: misc
+Priority: optional
+Maintainer: "Yuri Rocha" <yuri@yurirocha.com>
+Build-Depends: debhelper (>= 9.0.0), cmake, libboost-all-dev, libgtest-dev <!nocheck>, libssl-dev, nlohmann-json3-dev, ros-rolling-ros-workspace
+Homepage: https://mcp-cpp-sdk.yurirocha.com/
+Standards-Version: 3.9.2
+
+Package: ros-rolling-mcp-cpp-sdk
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libboost-all-dev, libssl-dev, nlohmann-json3-dev, ros-rolling-ros-workspace
+Description: A C++20 SDK for the Model Context Protocol (MCP): servers that give LLM applications tools, resources and prompts, and clients that use them.
