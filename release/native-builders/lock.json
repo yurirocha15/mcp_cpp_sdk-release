@@ -1,0 +1,225 @@
+{
+    "schema_version": 1,
+    "targets": [
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:98510ac07bb4545e389be502a8918b385c018bfe4ceeb5ac7e0375c782268b04",
+            "base_image": "ubuntu:22.04",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "ubuntu-jammy-amd64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:b5a243a99fe22c51a0c57d456a99d938452b0220bc2ad3f1177e4ae2977b6d12",
+            "kind": "apt",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "aarch64",
+            "base_digest": "sha256:88881eb36da489f9ff8746ece8048ca16cc94f80e8cd3ae7e8335d8822631591",
+            "base_image": "ubuntu:22.04",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "ubuntu-jammy-arm64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:33c6277d9e209e3bb312d3ffed2a11ca77dfbb1a306f39ca7d84890f402f8843",
+            "kind": "apt",
+            "runner": "ubuntu-24.04-arm"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:a2d43bffc46670d7108bb3c0468c67c5557c4c92e83e1e34cbff1322ad1b94dc",
+            "base_image": "ubuntu:24.04",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "ubuntu-noble-amd64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:22748c09f9308c6715098a1fce2877fc8f041d384dd08cc16857db72be647277",
+            "kind": "apt",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "aarch64",
+            "base_digest": "sha256:18b33ff3829707f31ada654a963b9ee35f2e6f0241b964bd17a22a9b330cb63d",
+            "base_image": "ubuntu:24.04",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "ubuntu-noble-arm64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:b5911fc7e9a97058e5604b329e99026253cfd256b5a2e511f8607e48ce276e9e",
+            "kind": "apt",
+            "runner": "ubuntu-24.04-arm"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:42527649dbc4f9197a6073f426f488cbff0e9cc9f2afce32d91c383e4875634a",
+            "base_image": "ubuntu:26.04",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "ubuntu-resolute-amd64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:b975576a384af8edc5c21745cc37390dc67f60e8e40458587d3eada7654c4b66",
+            "kind": "apt",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "aarch64",
+            "base_digest": "sha256:7f787d965bc0e4cd42b5f74c013515d6e24ce691c881c81c42e4db59a791e5ce",
+            "base_image": "ubuntu:26.04",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "ubuntu-resolute-arm64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:e56817f9960e120d87b862c9a61f6c77f2a12401ad586a5d7ee96018d7970ac7",
+            "kind": "apt",
+            "runner": "ubuntu-24.04-arm"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:f9c4778ec75d6b054367315b1eb4f3992ee5866b50de6d591a33e8904cba3f17",
+            "base_image": "debian:12",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "debian-bookworm-amd64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:dc00d80c2587760c3895e39f0678947427ce9e4f03536122b9a6e3ddedf66594",
+            "kind": "apt",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "aarch64",
+            "base_digest": "sha256:441888b788d52d35c32f28c10abb5c748f3427c7836f61612700d30afb4572cb",
+            "base_image": "debian:12",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "debian-bookworm-arm64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:d2d559c2baf82e66d18aa212fc3a1c0057a607f94eea32f062a1c7dcbd65dc73",
+            "kind": "apt",
+            "runner": "ubuntu-24.04-arm"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:15a71cc87173e191d5046f9c4288db4e8954b67f92e48d9587087826b0afe562",
+            "base_image": "debian:13",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "debian-trixie-amd64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:768ddc547697ad814701541c516a63d62a6d1378780f2905c3d8b75944788a1f",
+            "kind": "apt",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "aarch64",
+            "base_digest": "sha256:0daf3052d9359adaa0de63035b87949cc6c7966bfd6d60746d318ee1999f5edb",
+            "base_image": "debian:13",
+            "dockerfile": "release/native-builders/apt.Dockerfile",
+            "id": "debian-trixie-arm64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:aa49147f2c07493afa93fbb45f4d46f7c09d435144bf8feb03ab3e456016c3f0",
+            "kind": "apt",
+            "runner": "ubuntu-24.04-arm"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:1ad64e0ebefee83263fffacc5cb139b37ff70def215e4fe44720896c83353132",
+            "base_image": "fedora:43",
+            "dockerfile": "release/native-builders/fedora.Dockerfile",
+            "id": "fedora-43-x86_64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:1cda2244ccfbad850f83df8219dfe45dbcae52908031d9d4f1a1b06e36ca143a",
+            "kind": "rpm",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "aarch64",
+            "base_digest": "sha256:8de9a064b0d0371271a1ba30980563cb92af15e3be2a94b56d2b19fa215a4a45",
+            "base_image": "fedora:43",
+            "dockerfile": "release/native-builders/fedora.Dockerfile",
+            "id": "fedora-43-aarch64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:fbac031161199e8305cb48c4c64dec82758a8de099b912356244e480fb4cf9f3",
+            "kind": "rpm",
+            "runner": "ubuntu-24.04-arm"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:be9d65e2344d805cc11114319c685ecaa96b6d9b4350a0a6460cdb931babbd19",
+            "base_image": "fedora:44",
+            "dockerfile": "release/native-builders/fedora.Dockerfile",
+            "id": "fedora-44-x86_64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:d8c8488398a988904ebc2eead9db1f113b28bc9994ffb9622247092e92da1bf1",
+            "kind": "rpm",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "aarch64",
+            "base_digest": "sha256:e402cca673711fee025f9ce21c6c08b1bd25ee26b3c482119c8675fbaaedbc85",
+            "base_image": "fedora:44",
+            "dockerfile": "release/native-builders/fedora.Dockerfile",
+            "id": "fedora-44-aarch64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:74bd31a7bf7103209f990c675e2148f574b3170f57d3f6821704d758ec4dde6d",
+            "kind": "rpm",
+            "runner": "ubuntu-24.04-arm"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:dc973f4dffd28a1e6ae4d1662086d83bac34cd26f3b701e7ba51f4dcb300c80d",
+            "base_image": "almalinux:9.8",
+            "dockerfile": "release/native-builders/el.Dockerfile",
+            "id": "el-9-x86_64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:21a5cffd2131f657983d7f40ac22c0756fa0f9ccce9891c87eb31d1f9e1cff4d",
+            "kind": "rpm",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "aarch64",
+            "base_digest": "sha256:bcddb578f9b3d13526e46dff2ec54051c7380eafa3a1f891b6845066e30cb92d",
+            "base_image": "almalinux:9.8",
+            "dockerfile": "release/native-builders/el.Dockerfile",
+            "id": "el-9-aarch64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:89aea5718cbfc25cb3aa2802b3f297203ea300bfe4233ff17e254aa2d28fa020",
+            "kind": "rpm",
+            "runner": "ubuntu-24.04-arm"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:ba31c3299856068f77bc10574cad51b0a4f6a3dafb882668656e1639bee63db6",
+            "base_image": "almalinux:10.2",
+            "dockerfile": "release/native-builders/el.Dockerfile",
+            "id": "el-10-x86_64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:b7649ad538e0acd5af67f7cf6736988c526ce7ab9146805a7ec222598e11ee5d",
+            "kind": "rpm",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "aarch64",
+            "base_digest": "sha256:1e560bcbefdbb000a5ea7b97fd213e3fb1877359a5ffac1c5f91a78b460c4b55",
+            "base_image": "almalinux:10.2",
+            "dockerfile": "release/native-builders/el.Dockerfile",
+            "id": "el-10-aarch64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:193a82069f0cd2a895f82974d4b422ac1989accf79a9682d83ec69b018acd69e",
+            "kind": "rpm",
+            "runner": "ubuntu-24.04-arm"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:5b0bb8064e4fcb1b2092fdee45e959c3c2d18dc7fb986a046aaddaae4d731993",
+            "base_image": "archlinux:base",
+            "dockerfile": "release/native-builders/arch.Dockerfile",
+            "id": "aur-x86_64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:a90516db2d3673aa2c097218c31edbf88ef3c915251b4924d8094829adffe9fc",
+            "kind": "aur",
+            "runner": "ubuntu-24.04"
+        },
+        {
+            "architecture": "x86_64",
+            "base_digest": "sha256:a2d43bffc46670d7108bb3c0468c67c5557c4c92e83e1e34cbff1322ad1b94dc",
+            "base_image": "ubuntu:24.04",
+            "dockerfile": "release/native-builders/conan.Dockerfile",
+            "id": "conan-linux-x86_64",
+            "image": "ghcr.io/yurirocha15/mcp-cpp-sdk-release-builders",
+            "image_digest": "sha256:2794708e99072daebe65fa9c6445fe92ec9333407315280ee06b0c4de22b1d32",
+            "kind": "conan",
+            "runner": "ubuntu-24.04"
+        }
+    ]
+}
